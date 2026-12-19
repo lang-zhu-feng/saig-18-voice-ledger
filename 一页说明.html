@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>收工记账 · 陶仙居鱼籽炸酱面</title>
+<style>
+@page{size:A4;margin:15mm}
+*{box-sizing:border-box}body{color:#132e35;background:#f4f1eb;font:15px/1.7 "Microsoft YaHei",sans-serif;margin:0}main{max-width:765px;margin:24px auto;background:white;padding:36px 42px}header{display:flex;justify-content:space-between;font-weight:700;color:#9b4121;border-bottom:2px solid;padding-bottom:10px}h1{font-size:35px;letter-spacing:1px;line-height:1.3;margin:24px 0 10px}h2{font-size:20px;margin:20px 0 4px}p{margin:4px 0 10px}aside{margin:20px 0;background:#15444a;color:white;padding:18px 22px;border-radius:12px}aside b{display:block;font-size:23px;margin-top:4px}table{width:100%;border-collapse:collapse}td,th{padding:8px 6px;border-bottom:1px solid #d9dddc;text-align:left;vertical-align:top}th{color:#984121;width:95px}footer{margin-top:20px;padding-top:12px;border-top:2px solid #15444a;font-size:13px;color:#40565b}a{color:#9b4121} @media screen and (max-width:480px){main{margin:0;padding:20px 16px}header{flex-wrap:wrap;gap:8px}h1{font-size:27px}aside b{font-size:18px}th{width:80px}} @media print{body,main{background:white;padding:0;margin:0}body{print-color-adjust:exact}main{max-width:none}}
+</style></head><body><main>
+<header><span>陶仙居鱼籽炸酱面</span><span>18　小店与本地生活</span></header>
+<h1>收工说两笔，明早备多少面？</h1>
+<p>首次使用语音先运行“安装依赖与模型.cmd”，再双击“启动.cmd”。选“创建店主账号”，从空账本开始。再次使用时登录原账号。店主核对后记账，备料员只接收备料清单。</p>
+<aside>“卖了四碗面，每碗十块，又进了两斤肉，一共三十元。”<b>销售 40 元　采购 30 元　收支差 10 元</b></aside>
+<h2>口述后确认两笔</h2>
+<p>点“开始录音”并允许收音，看到电平后说话。结束后回听，改字重解析或手填漏项。金额冲突须先核对。确认后看日报、周报。更正保留原行，合计只计有效流水。收支差未扣房租与人工。</p>
+<h2>天气和库存怎样改变备料量？</h2>
+<p>在“明日备料”点地图选城市或主动定位，确认后按城市中心查询 Open-Meteo 次日预报。无历史时手填预计碗数。断网时可手填降水概率。</p>
+<table>
+<tr><th>低于 60%</th><td>50 碗 × 每碗 0.15 千克 − 库存 1.20 千克 = <strong>6.300 千克</strong></td></tr>
+<tr><th>达到 60%</th><td>销量估算下调 10%，同样库存需补 <strong>5.550 千克</strong>。库存再增 1 千克后需补 4.550 千克。天气系数与配方请按经营情况复核。</td></tr>
+</table>
+<h2>把清单交给备料员</h2>
+<p>店主在“店员”页生成邀请码。备料员在本机另一浏览器选“加入为备料员”，15 分钟内用一次性码创建独立账号。店主确认发单后，备料员接单、备齐，店主查看回执。可随时撤销成员授权。</p>
+<footer>语音在本机处理。只保存确认的城市编号。账本按账号隔离，依赖本机系统文件权限。<br><a href="本地核验.md">复测说明与画面</a>　<a href="README.md">操作说明</a>　<a href="交付视频/操作实录.mp4">操作实录</a></footer>
+</main></body></html>

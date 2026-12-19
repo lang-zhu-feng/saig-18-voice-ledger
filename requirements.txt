@@ -1,0 +1,4 @@
+# CPython 3.12 / win_amd64
+numpy==2.3.5 --hash=sha256:86945f2ee6d10cdfd67bcb4069c1662dd711f7e2a4343db5cecec06b87cf31aa
+sherpa-onnx==2.0.4 --hash=sha256:ede4c032ce527c953138c226e91228ed987c790987b7ac8c11b37da37ef66779
+sherpa-onnx-core==2.0.4 --hash=sha256:c4ae7a06bedc35b52f1278c2dbddd5d33758ae0573a11357bcf87577c8502574
